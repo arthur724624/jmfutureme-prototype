@@ -1,0 +1,1 @@
+import{aJ as m}from"./index-C-Ui8Rko.js";function l(o){const e=o.role==="personal",n=m.some(([r])=>r===o.id),s=e&&["Premium Monthly","Premium Annual"].includes(o.plan);return{personal:e,demo:n,premium:s,fullReports:e&&(s||n)}}export{l as a};
